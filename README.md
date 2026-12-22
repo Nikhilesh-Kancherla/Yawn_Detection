@@ -1,5 +1,4 @@
 # Yawn_Detection
-# Real-Time Driver Yawning Detection System
 
 A real-time driver yawning detection system developed using **Convolutional Neural Networks (CNN), TensorFlow, OpenCV, and MediaPipe** to identify yawning behaviour through webcam-based facial analysis.
 
