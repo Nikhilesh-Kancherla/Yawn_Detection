@@ -158,5 +158,3 @@ Both files are required for real-time detection.
 - Internet connection for initial dependency installation
 
 ---
-
-*Note: This project is developed for educational and experimental purposes. Yawning detection alone cannot reliably determine whether a driver is drowsy.*
